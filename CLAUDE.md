@@ -20,8 +20,12 @@
 
 ## Decisions & lessons
 - Thumb hold-taps (Backspace/RAISE, Tab/LOWER, Enter/GUI, Esc/Ctrl) send the tap on release,
-  so a quick tap lags slightly. Fixed with `require-prior-idle-ms = 150` (instant tap while typing)
-  and `quick-tap-ms = 150` (tap then hold = repeat). Plain keys are the only zero-lag option.
+  so a quick tap lags slightly. Plain keys are the only zero-lag option.
+- `require-prior-idle-ms` was tried and REVERTED (2026-12): fast typing into a layer gave the
+  tap instead (Tab + `o` instead of `(`). User prefers the plain markstos timing, as on the work
+  keyboard. Don't add it to layer thumbs again.
+- Kept `quick-tap-ms = 150` on thumb_lt only (Backspace, Tab): tap then hold = repeat.
+  Not on thumb_mt (Enter/GUI, Esc/Ctrl), so Esc then Ctrl in nvim stays reliable.
 - Typeractive uses `CONFIG_ZMK_KSCAN_DEBOUNCE_PRESS_MS=2` (Eyelash too). Release debounce is
   left at default on Typeractive, since a longer release debounce delays hold-tap taps.
 - Keys felt fast on Windows but laggy on the Mac. Suspect Mac Bluetooth (slower connection
