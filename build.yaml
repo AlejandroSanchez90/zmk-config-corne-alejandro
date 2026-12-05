@@ -1,21 +1,21 @@
 # One repo, two keyboards. Each push builds firmware for both.
 ---
 include:
-  # Typeractive Corne (classic 42-key, nice!nano v2)
+  # Typeractive (classic 42-key, nice!nano v2)
   - board: nice_nano_v2
     shield: corne_left nice_view_adapter nice_view
-    artifact-name: Typeractive-Corne-left
+    artifact-name: Typeractive-left
   - board: nice_nano_v2
     shield: corne_right nice_view_adapter nice_view
-    artifact-name: Typeractive-Corne-right
+    artifact-name: Typeractive-right
 
-  # Alibaba Corne (Eyelash, with joystick + knob)
+  # Eyelash (with joystick + knob)
   - board: eyelash_corne_left
     shield: nice_view
-    artifact-name: Alibaba-Corne-left
+    artifact-name: Eyelash-left
   - board: eyelash_corne_right
     shield: nice_view
-    artifact-name: Alibaba-Corne-right
+    artifact-name: Eyelash-right
 
   # Works for both (flash to each half to wipe pairings)
   - board: nice_nano_v2

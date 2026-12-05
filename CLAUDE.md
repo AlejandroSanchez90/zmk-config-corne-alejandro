@@ -3,7 +3,7 @@
 ## Setup
 - Two Cornes, one shared keymap (`config/corne_shared.dtsi`):
   - Typeractive = classic 42-key (nice!nano v2 + nice!view): `config/corne.keymap`, `config/corne.conf`
-  - Alibaba = Eyelash Corne (joystick + knob, unused): `config/eyelash_corne.keymap`, `config/eyelash_corne.conf`;
+  - Eyelash (joystick + knob, unused): `config/eyelash_corne.keymap`, `config/eyelash_corne.conf`;
     board module pinned to commit a7d93082 (newer upstream needs forked ZMK)
 - Layout: markstos-based, tuned for Windows + Mac. `main` is the live layout.
   - `markstos-stock` = history of the markstos port (kept, no longer worked on)
