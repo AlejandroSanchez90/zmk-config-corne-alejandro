@@ -2,9 +2,10 @@
 
 ## Setup
 - Two Cornes, one shared keymap (`config/corne_shared.dtsi`):
-  - Typeractive = classic 42-key (nice!nano v2 + nice!view): `config/corne.keymap`, `config/corne.conf`
-  - Eyelash (joystick + knob, unused): `config/eyelash_corne.keymap`, `config/eyelash_corne.conf`;
+  - Typeractive = HOME keyboard, classic 42-key (nice!nano v2 + nice!view): `config/corne.keymap`, `config/corne.conf`
+  - Eyelash = WORK keyboard (Mac), joystick + knob unused: `config/eyelash_corne.keymap`, `config/eyelash_corne.conf`;
     board module pinned to commit a7d93082 (newer upstream needs forked ZMK)
+- The user wants both to feel identical; when in doubt, copy the Eyelash settings.
 - Layout: markstos-based, tuned for Windows + Mac. `main` is the live layout.
   - `markstos-stock` = history of the markstos port (kept, no longer worked on)
   - `original-layout` = the pre-markstos layout
@@ -26,8 +27,7 @@
   keyboard. Don't add it to layer thumbs again.
 - Kept `quick-tap-ms = 150` on thumb_lt only (Backspace, Tab): tap then hold = repeat.
   Not on thumb_mt (Enter/GUI, Esc/Ctrl), so Esc then Ctrl in nvim stays reliable.
-- Typeractive uses `CONFIG_ZMK_KSCAN_DEBOUNCE_PRESS_MS=2` (Eyelash too). Release debounce is
-  left at default on Typeractive, since a longer release debounce delays hold-tap taps.
+- Both keyboards use debounce press 2 ms / release 12 ms (the Eyelash's original values).
 - Keys felt fast on Windows but laggy on the Mac. Suspect Mac Bluetooth (slower connection
   interval); test over USB before changing BLE connection settings. Also check macOS Slow Keys.
 - `CONFIG_ZMK_BLE_EXPERIMENTAL_FEATURES=y` is on to fix Mac reconnects (it also turns off 2M PHY).
