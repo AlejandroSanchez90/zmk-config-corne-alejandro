@@ -25,8 +25,7 @@
 - `require-prior-idle-ms` was tried and REVERTED (2026-12): fast typing into a layer gave the
   tap instead (Tab + `o` instead of `(`). User prefers the plain markstos timing, as on the work
   keyboard. Don't add it to layer thumbs again.
-- Kept `quick-tap-ms = 150` on thumb_lt only (Backspace, Tab): tap then hold = repeat.
-  Not on thumb_mt (Enter/GUI, Esc/Ctrl), so Esc then Ctrl in nvim stays reliable.
+- `quick-tap-ms = 150` on all thumb hold-taps (Backspace, Tab, Enter, Esc): tap then hold = repeat.
 - Both keyboards use debounce press 2 ms / release 12 ms (the Eyelash's original values).
 - Keys felt fast on Windows but laggy on the Mac. Suspect Mac Bluetooth (slower connection
   interval); test over USB before changing BLE connection settings. Also check macOS Slow Keys.

@@ -105,7 +105,7 @@
             quick-tap-ms = <150>;
         };
 
-        /* Thumb mod-tap: same timing. */
+        /* Thumb mod-tap: same timing, same double-tap-and-hold repeat. */
         thumb_mt: thumb_mt {
             compatible = "zmk,behavior-hold-tap";
             display-name = "Thumb Mod-Tap";
@@ -113,6 +113,7 @@
             bindings = <&kp>, <&kp>;
             flavor = "hold-preferred";
             tapping-term-ms = <125>;
+            quick-tap-ms = <150>;
         };
     };
 
